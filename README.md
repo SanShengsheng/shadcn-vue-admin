@@ -4,6 +4,24 @@ Shadcn Vue Admin 是一个基于 Vue 3、TypeScript、Vite 和 shadcn-vue 的中
 
 当前版本为 `0.1.0`。[查看版本说明](CHANGELOG.md)
 
+## 界面预览
+
+### 经营概览
+
+![浅色主题下的经营指标、营收趋势、流量来源和最近订单](docs/screenshots/dashboard.png)
+
+### 订单管理与三级菜单
+
+![深色主题下展开的业务管理和订单中心，以及订单列表、状态筛选和分页](docs/screenshots/orders-dark.png)
+
+### 界面偏好
+
+![偏好抽屉中的七种导航布局和侧边栏设置](docs/screenshots/preferences.png)
+
+### 移动端
+
+![手机上的待处理订单，列表以卡片展示](docs/screenshots/mobile-orders.png)
+
 ## 快速开始
 
 需要 Node.js 20.19 或更高的 20.x 版本，或 Node.js 22.12 及以上版本。在项目目录中运行以下命令。
